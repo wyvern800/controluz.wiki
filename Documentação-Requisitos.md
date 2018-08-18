@@ -18,6 +18,10 @@ funcionalidades especificando as entradas e saídas para todos os Requisitos Fun
 
 # 2. Descrição Geral
 
-## 2.1 Funções do Projeto
+## 2.1. Funções do Projeto
+Gerenciamento do acionamento da lâmpada a partir de acionamento sonoro: acender e apagar.
+
+## 2.2. Restrições Gerais
+O projeto não permitirá que seja efetuado acionamento com qualquer outro som que não seja o planejado.
  
 
