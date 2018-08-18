@@ -24,4 +24,8 @@ Gerenciamento do acionamento da lâmpada a partir de acionamento sonoro: acender
 ## 2.2. Restrições Gerais
 O projeto não permitirá que seja efetuado acionamento com qualquer outro som que não seja o planejado.
  
+# 3. Requisitos
 
+## 3.1 Requisitos Funcionais
+
+## 3.2 Requisitos Não Funcionais
