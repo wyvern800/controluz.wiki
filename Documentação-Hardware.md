@@ -20,6 +20,7 @@ Este modulo Relé 5V com 2 canais é a alternativa perfeita pra quem busca um m�
 ## **Sensor de Som KY-038 Microfone**
 O objetivo deste sensor é medir a intensidade sonora do ambiente ao seu redor, variando o estado de sua saída digital caso detectado um sinal sonoro. Possui um microfone de condensador elétrico e pode ser usado em sistemas de alarme por exemplo.
  O limite de detecção pode ser ajustado através do potenciômetro presente no sensor que regulará a saída digital D0. Contudo para ter uma resolução melhor é possível utilizar a saída analógica A0 e conectar a um conversor AD, como a presente no Arduino por exemplo.
+
 ![Microfone](https://uploads.filipeflop.com/2018/07/Sensor-de-som-KY-038-detalhe.png)
 
 ## **Protoboard 400 Pontos**
