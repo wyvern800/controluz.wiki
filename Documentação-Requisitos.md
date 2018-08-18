@@ -12,3 +12,12 @@ Abreviações:
    * RF: Requisito Funcional.
    * RNF: Requisito Não Funcional.
 
+## 1.4. Visão Geral do Documento
+Este documento apresenta uma descrição geral do projeto, e logo em seguida descreve suas
+funcionalidades especificando as entradas e saídas para todos os Requisitos Funcionais e Não Funcionais descrevendo cada um deles.
+
+# 2. Descrição Geral
+
+## 2.1 Funções do Projeto
+ 
+
