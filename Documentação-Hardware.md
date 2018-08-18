@@ -23,8 +23,14 @@ Esta documentação tem por objetivo explicar cada hardware responsável por faz
 ![Microfone](https://uploads.filipeflop.com/2018/07/Sensor-de-som-KY-038-detalhe.png)
 
 ## **Protoboard 400 Pontos**
+
 # Este Protoboard é uma excelente ferramenta para a montagem de circuitos eletrônicos, sendo uma maneira rápida, fácil e prática para montar seus projetos. Possui 400 pontos e em sua parte inferior há um adesivo que permite colá-lo em uma superfície isolante.
 ![!Protoboard](https://uploads.filipeflop.com/2017/07/SKU099734H.jpg)
+
+****Por fim esse deve ser o projeto após as ligações:
+![Projeto](https://uploads.filipeflop.com/2018/07/circuito-1024x689.png)
+
+(Fonte:https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/).
 
 
 
