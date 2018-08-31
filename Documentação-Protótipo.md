@@ -1,5 +1,7 @@
 # **Introdução**
+
 ## Devido ao grande avanço da tecnologia em todos os sentidos e áreas que se possa imaginar ao redor do mundo, as casas também se tornaram parte desse processo. As casas automatizadas, ou inteligentes vêm ganhando adeptos, projetos e cada vez mais produtos para que a tecnologia invada de vez as residencias, proporcionando segurança, comodidade e até diversão para os residentes.
+
 ## Existem vários "gadgets" que colaboram para o funcionamento de uma casa inteligente, o que aqui será tratado exclusivamente, é protótipo que simulará o acionamento das luzes de uma casa através do reconhecimento do som de palmas.
 
 https://media.giphy.com/media/l2Je7KakUV8NSv9W8/giphy.gif
@@ -12,6 +14,7 @@ Assim ficará o projeto com as ligações corretas:
 https://uploads.filipeflop.com/2018/07/circuito-768x517.png
 
 # **Código do protótipo**
+
 ## //Programa para acender as luzes com palmas
 int pino_som = 7; //Define o pino que será utilizado para o sensor de som
 int pino_rele = 5;     //E o que será utilizado para o rele
