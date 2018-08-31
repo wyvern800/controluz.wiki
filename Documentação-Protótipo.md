@@ -34,5 +34,5 @@ https://github.com/wyvern800/controluz/wiki/Documenta%C3%A7%C3%A3o-Hardware
 
 
 
-** Referências
+# Referências
 USANDO UM SENSOR DE SOM PARA ACENDER A LUZ BATENDO PALMAS. FILIPE FLOP. Disponível em: <https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/>. Acesso em: 31 ago. 2018.
