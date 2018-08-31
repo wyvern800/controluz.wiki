@@ -1,3 +1,5 @@
+![](https://i.imgur.com/USZkCSl.jpg)
+
 # 1. Introdução
 
 ## 1.1. Propósito do Documento
