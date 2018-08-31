@@ -1,3 +1,4 @@
+![](https://i.imgur.com/USZkCSl.jpg)
 
 # Introdução
 Esta documentação tem por objetivo explicar cada hardware responsável por fazer o funcionamento do acionamento da luz através da detecção sonora.
