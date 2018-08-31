@@ -1,3 +1,5 @@
+![](https://i.imgur.com/USZkCSl.jpg)
+
 #  Introdução
 
    Devido ao grande avanço da tecnologia em todos os sentidos e áreas que se possa imaginar ao redor do mundo, as casas também se tornaram parte desse processo. As casas automatizadas, ou inteligentes vêm ganhando adeptos, projetos e cada vez mais produtos para que a tecnologia invada de vez as residencias, proporcionando segurança, comodidade e até diversão para os residentes. Existem vários "gadgets" que colaboram para o funcionamento de uma casa inteligente, o que aqui será tratado exclusivamente, é protótipo que simulará o acionamento das luzes de uma casa através do reconhecimento do som de palmas.
