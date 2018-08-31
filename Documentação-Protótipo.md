@@ -1,8 +1,8 @@
 # **Introdução**
 
-## Devido ao grande avanço da tecnologia em todos os sentidos e áreas que se possa imaginar ao redor do mundo, as casas também se tornaram parte desse processo. As casas automatizadas, ou inteligentes vêm ganhando adeptos, projetos e cada vez mais produtos para que a tecnologia invada de vez as residencias, proporcionando segurança, comodidade e até diversão para os residentes.
+Devido ao grande avanço da tecnologia em todos os sentidos e áreas que se possa imaginar ao redor do mundo, as casas também se tornaram parte desse processo. As casas automatizadas, ou inteligentes vêm ganhando adeptos, projetos e cada vez mais produtos para que a tecnologia invada de vez as residencias, proporcionando segurança, comodidade e até diversão para os residentes.
 
-## Existem vários "gadgets" que colaboram para o funcionamento de uma casa inteligente, o que aqui será tratado exclusivamente, é protótipo que simulará o acionamento das luzes de uma casa através do reconhecimento do som de palmas.
+Existem vários "gadgets" que colaboram para o funcionamento de uma casa inteligente, o que aqui será tratado exclusivamente, é protótipo que simulará o acionamento das luzes de uma casa através do reconhecimento do som de palmas.
 
 ![](https://media.giphy.com/media/l2Je7KakUV8NSv9W8/giphy.gif)
 
@@ -10,13 +10,15 @@ O Protótipo será desenvolvido com a utilização do Arduíno ligado ao protobo
 
 ![](https://uploads.filipeflop.com/2018/07/imagemajustando-768x378.png)
 
-Assim ficará o projeto com as ligações corretas:
+
+
+                     Assim ficará o projeto com as ligações corretas:
 
 ![](https://uploads.filipeflop.com/2018/07/circuito-768x517.png)
 
 # **Código do protótipo** 
 
- `//Programa para acender as luzes com palmas
+ //Programa para acender as luzes com palmas
 int pino_som = 7; //Define o pino que será utilizado para o sensor de som
 int pino_rele = 5;     //E o que será utilizado para o rele
 boolean rele = HIGH; // Define um booleano para poder usar a operacao NAO
@@ -34,7 +36,7 @@ void loop() {
     digitalWrite(pino_rele, rele); // Manda o valor da variavel para o rele
     delay(1000); // Aguarda 1 segundo para não ficar ligando e desligando sem parar
    }
-}`
+}
 
 # **Para informações sobre os hardwares do protótipo:** 
 https://github.com/wyvern800/controluz/wiki/Documenta%C3%A7%C3%A3o-Hardware
