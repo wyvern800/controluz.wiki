@@ -7,15 +7,16 @@
 ![](https://media.giphy.com/media/l2Je7KakUV8NSv9W8/giphy.gif)
 
 O Protótipo será desenvolvido com a utilização do Arduíno ligado ao protoboard, onde estará conectado um microfone capaz de identificar a intensão do som mas não de diferencia lo,ainda sim para o protótipo o mesmo funcionará bem. O relé de estado sólido estará juntamente com o arduino medindo a intensidade do som para se necessário ajustar de acordo com a intensidade. No sensor que se encontra no microfone, se encontram 2 saídas, a analógica e a digital. Na analógica, a intensidade do som varia proporcionalmente com relação ao seu valor. Já na digital um nível é configurado, caso o som atinja ou ultrapasse aquele nível a saída será 1 caso contrário, sua saída é 0.O potenciômetro altera a sensibilidade do microfone, alterando ambas as saídas. No caso específico desse projeto o potenciômetro será configurado para para não acionar conforme o som ambiente mas sim para quando o som da palma for emitido.
-https://uploads.filipeflop.com/2018/07/imagemajustando-768x378.png
+
+![](https://uploads.filipeflop.com/2018/07/imagemajustando-768x378.png)
 
 Assim ficará o projeto com as ligações corretas:
 
 ![](https://uploads.filipeflop.com/2018/07/circuito-768x517.png)
 
-# **Código do protótipo**
+# Código do protótipo
 
-## //Programa para acender as luzes com palmas
+ `//Programa para acender as luzes com palmas
 int pino_som = 7; //Define o pino que será utilizado para o sensor de som
 int pino_rele = 5;     //E o que será utilizado para o rele
 boolean rele = HIGH; // Define um booleano para poder usar a operacao NAO
@@ -33,10 +34,10 @@ void loop() {
     digitalWrite(pino_rele, rele); // Manda o valor da variavel para o rele
     delay(1000); // Aguarda 1 segundo para não ficar ligando e desligando sem parar
    }
-}
+}`
 
 # Para informações sobre os hardwares do protótipo: 
 https://github.com/wyvern800/controluz/wiki/Documenta%C3%A7%C3%A3o-Hardware
 
-# **Referências**
+# Referências
 ## USANDO UM SENSOR DE SOM PARA ACENDER A LUZ BATENDO PALMAS. FILIPE FLOP. Disponível em: <https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/>. Acesso em: 31 ago. 2018.
