@@ -16,7 +16,7 @@
 
 
 
-                     Assim ficará o projeto com as ligações corretas:
+## Projeto após ligações corretas:
 
 ![](https://uploads.filipeflop.com/2018/07/circuito-768x517.png)
 
