@@ -30,9 +30,9 @@ O projeto não permitirá que seja efetuado acionamento com qualquer outro som q
 
 ## 3.1 Requisitos Funcionais
 ### 3.1.1 Acionamento
-Descrição: O projeto deve acionar a lâmpada.
-Entrada: Detecção sonora.
-Processo: Detecta e interpreta o som de acionamento.
-Saída: Lâmpada aciona com sucesso.
+Descrição: O projeto deve acionar a lâmpada.  
+Entrada: Detecção sonora.  
+Processo: Detecta e interpreta o som de acionamento.  
+Saída: Lâmpada aciona com sucesso.  
 
 ## 3.2 Requisitos Não Funcionais
