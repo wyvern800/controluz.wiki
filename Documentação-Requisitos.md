@@ -30,9 +30,14 @@ O projeto não permitirá que seja efetuado acionamento com qualquer outro som q
 
 ## 3.1 Requisitos Funcionais
 ### 3.1.1 Acionamento
-Descrição: O projeto deve acionar a lâmpada.  
-Entrada: Detecção sonora.  
-Processo: Detecta e interpreta o som de acionamento.  
-Saída: Lâmpada aciona com sucesso.  
+**Descrição:** O projeto deve acionar a lâmpada.  
+**Entrada:** Detecção sonora.  
+**Processo:** Detecta e interpreta o som de acionamento.  
+**Saída:** Lâmpada aciona com sucesso.  
 
 ## 3.2 Requisitos Não Funcionais
+### 3.2.1 Software
+O compilador utilizado será o Arduino IDE mais recente
+### 3.2.2 Linguagem de programação
+A programação do projeto será produzida em Java que será o código principal de acionamento ao detectar o som, e Kotlin que será responsável pelo acionamento pelo smartphone.
+### 3.2.3 
