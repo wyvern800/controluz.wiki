@@ -33,6 +33,7 @@ O modelo será padronizado conforme as seguintes regras:
 * Toda ação ou criação deverá ter um comentário descrevendo a função do código  
   
 > Código Atual  
+  
 `//Programa para acender as luzes com palmas`  
 `int pino_som = 7; //Define o pino que será utilizado para o sensor de som`  
 `int pino_rele = 5;     //E o que será utilizado para o rele`  
