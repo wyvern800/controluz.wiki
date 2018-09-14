@@ -13,11 +13,12 @@ Para a codificação android, se usará o javadoc, o qual é integrado ao Androi
 * A Activity irá conter um cabeçalho com comentários informando o autor e dando uma descrição da tela e quaisquer frameworks e bibliotecas usadas.  
 * Já os métodos devem ser comentados com uma descrição e todos os parâmetros e retornos explicados.   
 
-> Exemplo 1  
- `/**`
- `* @author Matheus, Vinicius, Hugo, Leonardo`
- `*`
- `* Esta activity cria um card `
+> Exemplo 1 
+    
+ `/**`  
+ `* @author Matheus, Vinicius, Hugo, Leonardo`  
+ `*`  
+ `* Esta activity cria um card `  
  `* utiliza MaterialCardView`
  `*`
  `* @see MaterialCardView`
