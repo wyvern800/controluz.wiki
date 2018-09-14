@@ -15,14 +15,14 @@ Para a codificação android, se usará o javadoc, o qual é integrado ao Androi
 
 > Exemplo 1 
     
- `/**  
+ `/**`  
  `* @author Matheus, Vinicius, Hugo, Leonardo`  
  `*`  
  `* Esta activity cria um card `  
- `* utiliza MaterialCardView`
- `*`
- `* @see MaterialCardView`
- `* @link https://developer.android.com/reference/com/google/android/material/card/`
+ `* utiliza MaterialCardView`  
+ `*`  
+ `* @see MaterialCardView`  
+ `* @link https://developer.android.com/reference/com/google/android/material/card/`  
  `*/`
 
 ### Código arduino  
