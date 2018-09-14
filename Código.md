@@ -26,25 +26,26 @@ Para a codificação android, se usará o javadoc, o qual é integrado ao Androi
 
 ### Código arduino  
 Para a programação no Arduino, será usada a IDE própria, fazendo uso da linguagem Wiring. Mais informações disponíveis em:  
-* [Clique para acessar](https://en.wikipedia.org/wiki/Wiring_(development_platform))  
+* [Clique para acessar](https://en.wikipedia.org/wiki/Wiring_(development_platform))    
+  
 O modelo será padronizado conforme as seguintes regras:  
 * Toda ação ou criação deverá ter um comentário descrevendo a função do código  
   
 > Código Atual  
-`//Programa para acender as luzes com palmas`
-`int pino_som = 7; //Define o pino que será utilizado para o sensor de som`
-`int pino_rele = 5;     //E o que será utilizado para o rele`
-`boolean rele = HIGH; // Define um booleano para poder usar a operacao NAO`
-
-`void setup() {`
-  `pinMode(pino_som, INPUT); //Coloca o pino do sensor de som como entrada`
-  `pinMode(pino_rele, OUTPUT);   // E o do rele como saida`
-`}`
-
-`void loop() {`
-  `int som = digitalRead(pino_som); //Verifica se a saida do sensor esta ativa`
+`//Programa para acender as luzes com palmas`  
+`int pino_som = 7; //Define o pino que será utilizado para o sensor de som`  
+`int pino_rele = 5;     //E o que será utilizado para o rele`  
+`boolean rele = HIGH; // Define um booleano para poder usar a operacao NAO`  
   
-   `if(som){ // Se o som estiver alto`
+`void setup() {`  
+  `pinMode(pino_som, INPUT); //Coloca o pino do sensor de som como entrada`  
+  `pinMode(pino_rele, OUTPUT);   // E o do rele como saida`  
+`}`  
+  
+`void loop() {`  
+  `int som = digitalRead(pino_som); //Verifica se a saida do sensor esta ativa`  
+    
+   `if(som){ // Se o som estiver alto`  
     `rele = !rele; //Operacao NAO: Se estiver LOW, passa pra HIGH. Se estiver HIGH passa para LOW`
     `digitalWrite(pino_rele, rele); // Manda o valor da variavel para o rele`
     `delay(1000); // Aguarda 1 segundo para não ficar ligando e desligando sem parar`
