@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/USZkCSl.jpg)
 
-### Introdução  
+## Introdução  
   
 Nesta seção, serão descritos os modelos de códigos usados no projeto, separados entre códigos android e códigos arduino.   
 
