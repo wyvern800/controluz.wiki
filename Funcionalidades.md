@@ -22,3 +22,4 @@
 **E** o sistema transmite o comando para o led.  
 **E** o arduíno falha em ligar o led.  
 **Então** o arduíno retorna um relatório de erro ao sistema.  
+**E** uma mensagem de erro aparece na tela do celular.  
