@@ -15,7 +15,7 @@ Para a codificação android, se usará o javadoc, o qual é integrado ao Androi
 
 > Exemplo 1 
     
- `/**`  
+ `/**  
  `* @author Matheus, Vinicius, Hugo, Leonardo`  
  `*`  
  `* Esta activity cria um card `  
