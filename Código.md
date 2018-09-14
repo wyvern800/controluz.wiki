@@ -4,7 +4,7 @@
   
 Nesta seção, serão descritos os modelos de códigos usados no projeto, separados entre códigos android e códigos arduino.   
 
-### Código Android  
+## Código Android  
   
 Para a codificação android, se usará o javadoc, o qual é integrado ao Android Studio. Mais informações disponíveis em:  
 * [Clique para acessar](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)  
