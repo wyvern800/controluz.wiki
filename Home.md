@@ -1,2 +1,6 @@
 ![](https://i.imgur.com/USZkCSl.jpg)
-Welcome to the controluz wiki!
+Bem vindo ao projeto controluz.
+
+###Contribuidores  
+1- Matheus Guilherme Ferreira
+2- Leonardo 
