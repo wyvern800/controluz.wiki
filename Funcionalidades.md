@@ -16,7 +16,7 @@
 
 ***
 
-## Cenário 3 : Falha
+### Cenário 3 : Falha
 **Quando** executo o comando de ligar o led.
 **E** o sistema transmite o comando para o led.
 **E** o arduíno falha em ligar o led.
