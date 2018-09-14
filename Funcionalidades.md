@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/USZkCSl.jpg)
 
-###Funcionalidade 1: Requisito 1 - Controle do led..  
+## Funcionalidade 1: Requisito 1 - Controle do led..  
 **SENDO** um usuário autenticado e com as permissões necessárias.  
 **POSSO** enviar comandos para equipamentos.  
 **PARA** atuar e consultar estado do equipamento.  
