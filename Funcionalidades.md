@@ -1,4 +1,4 @@
-![](blob:https://imgur.com/87e16077-0a16-48bf-92a6-4951eb93a0ab)
+![](https://i.imgur.com/USZkCSl.jpg)
 
 ### Cenário 1 : Ativação 
 **Dado que** o estado do led consta como ligado no sistema.  
