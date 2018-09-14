@@ -7,7 +7,7 @@ Nesta seção, serão descritos os modelos de códigos usados no projeto, separa
 ### Código Android  
   
 Para a codificação android, se usará o javadoc, o qual é integrado ao Android Studio. Mais informações disponíveis em:  
-* [Clique aqui para acessar](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)  
+* [Clique para acessar](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)  
   
 ### O modelo irá seguir o seguinte padrão:  
 * A Activity irá conter um cabeçalho com comentários informando o autor e dando uma descrição da tela e quaisquer frameworks e bibliotecas usadas.  
