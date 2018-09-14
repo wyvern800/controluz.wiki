@@ -5,7 +5,7 @@
 **POSSO** enviar comandos para equipamentos.  
 **PARA** atuar e consultar estado do equipamento.  
   
-Cenario 1: Ligar LED
+### Cenario 1: Ligar LED  
 **Dado que** o estado do led consta como ligado no sistema.  
 **Quando** o usuário executa palmas, ou a clica no botão através do celular.  
 **E** o led deverá acender.  
