@@ -25,7 +25,7 @@ Para a codificação android, se usará o javadoc, o qual é integrado ao Androi
  `* @link https://developer.android.com/reference/com/google/android/material/card/`  
  `*/`
 
-### Código arduino  
+## Código arduino  
 Para a programação no Arduino, será usada a IDE própria, fazendo uso da linguagem Wiring. Mais informações disponíveis em:  
 * [Clique para acessar](https://en.wikipedia.org/wiki/Wiring_(development_platform))    
   
