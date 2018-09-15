@@ -7,7 +7,8 @@
   
 ### Cenario 1: Ligar LED  
 **Dado que** o estado do led consta como ligado no sistema  
-**Quando** o usuário executa palmas, ou a clica no botão através do celular  
+**Quando** o usuário executa palmas 
+**OU** o usuário clica no botão através do celular  
 **E** o led deverá acender    
 **E** envia ao Firebase o status como ligado  
   
